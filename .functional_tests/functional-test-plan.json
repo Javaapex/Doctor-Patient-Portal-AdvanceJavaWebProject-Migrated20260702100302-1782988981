@@ -1,0 +1,326 @@
+{
+  "strategy": "template_rendered_from_project_profile",
+  "planning": {
+    "mode": "deterministic_profile_plus_llm",
+    "llmEnhanced": true,
+    "schemaVersion": "functional-test-plan.v1",
+    "message": "Generated from static project analysis and stable templates. LLM enhancement can add richer user-flow actions when enabled.",
+    "llmProvider": "groq",
+    "llmAddedTests": 8,
+    "llmMessage": "LLM supplied valid structured functional tests that were merged into stable templates."
+  },
+  "tests": [
+    {
+      "name": "UI route / loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin/doctor loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/doctor",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin/doctor.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/doctor.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin/edit_doctor loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/edit_doctor",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin/edit_doctor.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/edit_doctor.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin/index.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/index.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin/patient loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/patient",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin/patient.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/patient.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin/view_doctor loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/view_doctor",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin/view_doctor.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/view_doctor.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin_login loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin_login",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin_login.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin_login.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /change_password loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/change_password",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /change_password.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/change_password.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /doctor loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /doctor/comment loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/comment",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /doctor/comment.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/comment.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /doctor/edit_profile loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/edit_profile",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /doctor/edit_profile.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/edit_profile.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "Doctor Login",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor_login",
+      "actions": [
+        {
+          "action": "navigate",
+          "value": "/doctor_login"
+        },
+        {
+          "action": "fill",
+          "locator": "input[name='username']",
+          "value": "doctor"
+        },
+        {
+          "action": "fill",
+          "locator": "input[name='password']",
+          "value": "password"
+        },
+        {
+          "action": "click",
+          "locator": "button[type='submit']"
+        },
+        {
+          "action": "assert_url",
+          "value": "/doctor"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "Signup",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/signup",
+      "actions": [
+        {
+          "action": "navigate",
+          "value": "/signup"
+        },
+        {
+          "action": "fill",
+          "locator": "input[name='username']",
+          "value": "newuser"
+        },
+        {
+          "action": "fill",
+          "locator": "input[name='email']",
+          "value": "newuser@example.com"
+        },
+        {
+          "action": "fill",
+          "locator": "input[name='password']",
+          "value": "newpassword"
+        },
+        {
+          "action": "fill",
+          "locator": "input[name='confirmPassword']",
+          "value": "newpassword"
+        },
+        {
+          "action": "click",
+          "locator": "button[type='submit']"
+        },
+        {
+          "action": "assert_url",
+          "value": "/login"
+        }
+      ],
+      "status": "passed"
+    }
+  ]
+}

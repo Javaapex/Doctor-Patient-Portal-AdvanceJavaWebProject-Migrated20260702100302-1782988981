@@ -1,0 +1,185 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: functional.spec.ts >> UI route /doctor/comment.jsp loads
+- Location: functional.spec.ts:209:5
+
+# Error details
+
+```
+TypeError: _test.test.get is not a function
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - heading "HTTP ERROR 503 Service Unavailable" [level=2] [ref=e2]
+  - table [ref=e3]:
+    - rowgroup [ref=e4]:
+      - 'row "URI: /doctor/comment.jsp" [ref=e5]':
+        - rowheader "URI:" [ref=e6]
+        - cell "/doctor/comment.jsp" [ref=e7]
+      - 'row "STATUS: 503" [ref=e8]':
+        - rowheader "STATUS:" [ref=e9]
+        - cell "503" [ref=e10]
+      - 'row "MESSAGE: Service Unavailable" [ref=e11]':
+        - rowheader "MESSAGE:" [ref=e12]
+        - cell "Service Unavailable" [ref=e13]
+      - 'row "SERVLET: -" [ref=e14]':
+        - rowheader "SERVLET:" [ref=e15]
+        - cell "-" [ref=e16]
+  - separator [ref=e17]
+  - link "Powered by Jetty:// 9.4.53.v20231009" [ref=e18] [cursor=pointer]:
+    - /url: https://eclipse.org/jetty
+  - separator [ref=e19]
+```
+
+# Test source
+
+```ts
+  112 | });
+  113 | test('UI route /admin/view_doctor loads', async ({ page }) => {
+  114 |   const response = await page.goto(`${baseUrl}/admin/view_doctor`, { waitUntil: 'networkidle', timeout: 15000 });
+  115 |   if (response.status() >= 400) {
+  116 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+  117 |   }
+  118 |   expect(response.status()).toBeLessThan(400);
+  119 |   const content = await page.content();
+  120 |   expect(content).not.toContain('Service Unavailable');
+  121 |   expect(content).not.toContain('Error 503');
+  122 |   // Verify it's the migrated application shell
+  123 |   await expect(page.locator('body')).toBeVisible();
+  124 | });
+  125 | test('UI route /admin/view_doctor.jsp loads', async ({ page }) => {
+  126 |   const response = await page.goto(`${baseUrl}/admin/view_doctor.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+  127 |   if (response.status() >= 400) {
+  128 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+  129 |   }
+  130 |   expect(response.status()).toBeLessThan(400);
+  131 |   const content = await page.content();
+  132 |   expect(content).not.toContain('Service Unavailable');
+  133 |   expect(content).not.toContain('Error 503');
+  134 |   // Verify it's the migrated application shell
+  135 |   await expect(page.locator('body')).toBeVisible();
+  136 | });
+  137 | test('UI route /admin_login loads', async ({ page }) => {
+  138 |   const response = await page.goto(`${baseUrl}/admin_login`, { waitUntil: 'networkidle', timeout: 15000 });
+  139 |   if (response.status() >= 400) {
+  140 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+  141 |   }
+  142 |   expect(response.status()).toBeLessThan(400);
+  143 |   const content = await page.content();
+  144 |   expect(content).not.toContain('Service Unavailable');
+  145 |   expect(content).not.toContain('Error 503');
+  146 |   // Verify it's the migrated application shell
+  147 |   await expect(page.locator('body')).toBeVisible();
+  148 | });
+  149 | test('UI route /admin_login.jsp loads', async ({ page }) => {
+  150 |   const response = await page.goto(`${baseUrl}/admin_login.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+  151 |   if (response.status() >= 400) {
+  152 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+  153 |   }
+  154 |   expect(response.status()).toBeLessThan(400);
+  155 |   const content = await page.content();
+  156 |   expect(content).not.toContain('Service Unavailable');
+  157 |   expect(content).not.toContain('Error 503');
+  158 |   // Verify it's the migrated application shell
+  159 |   await expect(page.locator('body')).toBeVisible();
+  160 | });
+  161 | test('UI route /change_password loads', async ({ page }) => {
+  162 |   const response = await page.goto(`${baseUrl}/change_password`, { waitUntil: 'networkidle', timeout: 15000 });
+  163 |   if (response.status() >= 400) {
+  164 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+  165 |   }
+  166 |   expect(response.status()).toBeLessThan(400);
+  167 |   const content = await page.content();
+  168 |   expect(content).not.toContain('Service Unavailable');
+  169 |   expect(content).not.toContain('Error 503');
+  170 |   // Verify it's the migrated application shell
+  171 |   await expect(page.locator('body')).toBeVisible();
+  172 | });
+  173 | test('UI route /change_password.jsp loads', async ({ page }) => {
+  174 |   const response = await page.goto(`${baseUrl}/change_password.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+  175 |   if (response.status() >= 400) {
+  176 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+  177 |   }
+  178 |   expect(response.status()).toBeLessThan(400);
+  179 |   const content = await page.content();
+  180 |   expect(content).not.toContain('Service Unavailable');
+  181 |   expect(content).not.toContain('Error 503');
+  182 |   // Verify it's the migrated application shell
+  183 |   await expect(page.locator('body')).toBeVisible();
+  184 | });
+  185 | test('UI route /doctor loads', async ({ page }) => {
+  186 |   const response = await page.goto(`${baseUrl}/doctor`, { waitUntil: 'networkidle', timeout: 15000 });
+  187 |   if (response.status() >= 400) {
+  188 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+  189 |   }
+  190 |   expect(response.status()).toBeLessThan(400);
+  191 |   const content = await page.content();
+  192 |   expect(content).not.toContain('Service Unavailable');
+  193 |   expect(content).not.toContain('Error 503');
+  194 |   // Verify it's the migrated application shell
+  195 |   await expect(page.locator('body')).toBeVisible();
+  196 | });
+  197 | test('UI route /doctor/comment loads', async ({ page }) => {
+  198 |   const response = await page.goto(`${baseUrl}/doctor/comment`, { waitUntil: 'networkidle', timeout: 15000 });
+  199 |   if (response.status() >= 400) {
+  200 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+  201 |   }
+  202 |   expect(response.status()).toBeLessThan(400);
+  203 |   const content = await page.content();
+  204 |   expect(content).not.toContain('Service Unavailable');
+  205 |   expect(content).not.toContain('Error 503');
+  206 |   // Verify it's the migrated application shell
+  207 |   await expect(page.locator('body')).toBeVisible();
+  208 | });
+  209 | test('UI route /doctor/comment.jsp loads', async ({ page }) => {
+  210 |   const response = await page.goto(`${baseUrl}/doctor/comment.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+  211 |   if (response.status() >= 400) {
+> 212 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+      |                                   ^ TypeError: _test.test.get is not a function
+  213 |   }
+  214 |   expect(response.status()).toBeLessThan(400);
+  215 |   const content = await page.content();
+  216 |   expect(content).not.toContain('Service Unavailable');
+  217 |   expect(content).not.toContain('Error 503');
+  218 |   // Verify it's the migrated application shell
+  219 |   await expect(page.locator('body')).toBeVisible();
+  220 | });
+  221 | test('UI route /doctor/edit_profile loads', async ({ page }) => {
+  222 |   const response = await page.goto(`${baseUrl}/doctor/edit_profile`, { waitUntil: 'networkidle', timeout: 15000 });
+  223 |   if (response.status() >= 400) {
+  224 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+  225 |   }
+  226 |   expect(response.status()).toBeLessThan(400);
+  227 |   const content = await page.content();
+  228 |   expect(content).not.toContain('Service Unavailable');
+  229 |   expect(content).not.toContain('Error 503');
+  230 |   // Verify it's the migrated application shell
+  231 |   await expect(page.locator('body')).toBeVisible();
+  232 | });
+  233 | test('UI route /doctor/edit_profile.jsp loads', async ({ page }) => {
+  234 |   const response = await page.goto(`${baseUrl}/doctor/edit_profile.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+  235 |   if (response.status() >= 400) {
+  236 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+  237 |   }
+  238 |   expect(response.status()).toBeLessThan(400);
+  239 |   const content = await page.content();
+  240 |   expect(content).not.toContain('Service Unavailable');
+  241 |   expect(content).not.toContain('Error 503');
+  242 |   // Verify it's the migrated application shell
+  243 |   await expect(page.locator('body')).toBeVisible();
+  244 | });
+  245 | test('Doctor Login', async ({ page }) => {
+  246 | });
+  247 | test('Signup', async ({ page }) => {
+  248 | });
+  249 | 
+```
